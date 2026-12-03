@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Result Connect | Conectando estratégia, tecnologia e resultados</title>
+<title>Connect Pontis LLC | Strategy, Automation & Digital Infrastructure</title>
+<meta name="description" content="Connect Pontis LLC — High-speed web engineering, Python automation, API integrations, and cloud infrastructure for modern businesses.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -44,7 +45,7 @@
     border:1px solid var(--gold);color:var(--gold);background:transparent;cursor:pointer;transition:.3s;
   }
   .btn:hover{background:var(--gold);color:#0A0A0B;}
-  .btn-solid{background:var(--gold);color:#0A0A0B;border-color:var(--gold);}
+  .btn-solid{background:var(--gold);color:#0A0A0B;border-color:var(--gold);font-weight:500;}
   .btn-solid:hover{background:var(--gold-soft);border-color:var(--gold-soft);}
 
   /* HEADER */
@@ -54,9 +55,10 @@
     padding:22px 6vw;background:rgba(10,10,11,0);transition:.35s;
   }
   header.scrolled{background:rgba(10,10,11,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(6px);}
-  .logo{display:flex;align-items:baseline;gap:8px;font-family:'Orbitron',sans-serif;font-size:19px;letter-spacing:2px;}
+  .logo{display:flex;align-items:baseline;gap:8px;font-family:'Orbitron',sans-serif;font-size:18px;letter-spacing:2px;}
   .logo .r{color:var(--gold);font-weight:700;}
-  .logo .c{color:var(--text);font-weight:600;font-size:15px;}
+  .logo .c{color:var(--text);font-weight:600;font-size:14.5px;}
+  .logo .llc{color:var(--text-soft);font-weight:500;font-size:11.5px;letter-spacing:1.5px;}
   nav ul{display:flex;gap:32px;}
   nav a{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--text-soft);transition:.3s;border-bottom:1px solid transparent;padding-bottom:4px;}
   nav a:hover{color:var(--gold);border-color:var(--gold);}
@@ -79,10 +81,10 @@
   .hero-inner{position:relative;max-width:760px;}
   .hero h1{font-size:52px;line-height:1.2;font-weight:500;font-family:'Poppins',sans-serif;}
   .hero h1 b{color:var(--gold);font-weight:600;}
-  .hero p{margin-top:22px;font-size:15px;color:var(--text-soft);line-height:1.85;max-width:520px;font-weight:300;}
+  .hero p{margin-top:22px;font-size:15px;color:var(--text-soft);line-height:1.85;max-width:540px;font-weight:300;}
   .hero-actions{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;}
 
-  /* O QUE FAZEMOS */
+  /* WHAT WE DO */
   .services{background:var(--bg-soft);}
   .service-row{
     display:grid;grid-template-columns:90px 220px 1fr;gap:28px;align-items:start;
@@ -96,7 +98,7 @@
   .service-num{font-family:'Orbitron',sans-serif;font-size:22px;font-weight:700;opacity:.9;margin-top:6px;}
   .service-title-wrap{padding-top:6px;}
   .service-title{font-size:19px;font-weight:600;margin-bottom:6px;}
-  .service-desc{font-size:13.5px;color:var(--text-soft);line-height:1.7;margin-bottom:14px;max-width:420px;}
+  .service-desc{font-size:13.5px;color:var(--text-soft);line-height:1.7;margin-bottom:14px;max-width:440px;}
   .service-bullets{display:flex;flex-wrap:wrap;gap:8px;}
   .service-bullets li{
     font-size:11px;letter-spacing:.4px;color:var(--text-soft);border:1px solid var(--line);
@@ -113,7 +115,7 @@
   .c-infra .service-num{color:var(--purple);}
   .c-operacao .service-num{color:var(--teal);}
 
-  /* FILOSOFIA */
+  /* PHILOSOPHY */
   .philosophy{text-align:center;}
   .philosophy-lines{max-width:680px;margin:50px auto 0;display:flex;flex-direction:column;gap:26px;}
   .philosophy-lines p{
@@ -123,7 +125,7 @@
   .philosophy-lines p:last-child{border:0;}
   .philosophy-lines p b{color:var(--gold);font-weight:600;}
 
-  /* RESULTADOS box */
+  /* RESULTS BOX */
   .results-box{
     margin-top:60px;border:1px solid var(--gold);padding:34px 40px;display:flex;gap:40px;
     flex-wrap:wrap;justify-content:center;max-width:680px;margin-left:auto;margin-right:auto;
@@ -145,20 +147,32 @@
     border:1px solid var(--line);padding:9px 14px;border-radius:4px;background:var(--bg);
   }
 
-  /* CONTATO */
+  /* CONTACT */
   .contact{text-align:center;}
   .contact h2{font-size:34px;font-weight:500;margin-bottom:16px;}
-  .contact p{color:var(--text-soft);font-size:14.5px;max-width:460px;margin:0 auto 34px;line-height:1.8;}
+  .contact p{color:var(--text-soft);font-size:14.5px;max-width:500px;margin:0 auto 34px;line-height:1.8;}
+  .contact-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;align-items:center;}
+  .us-phone{
+    margin-top:26px;font-size:13px;color:var(--text-soft);letter-spacing:.6px;
+  }
+  .us-phone a{color:var(--gold);font-weight:500;transition:.3s;}
+  .us-phone a:hover{color:var(--gold-soft);}
 
   footer{
     padding:50px 6vw;border-top:1px solid var(--line);text-align:center;
   }
   footer .logo{justify-content:center;margin-bottom:10px;}
-  footer .foot-tag{font-size:12px;color:var(--text-soft);margin-bottom:10px;}
+  footer .foot-tag{font-size:12px;color:var(--text-soft);margin-bottom:8px;}
+  footer .foot-entity{font-size:11.5px;color:var(--gold);letter-spacing:.8px;margin-bottom:8px;}
   footer .foot-copy{font-size:11px;color:var(--text-faint);letter-spacing:.5px;}
 
   @media(max-width:900px){
-    nav, .burger-hide{display:none;}
+    nav{display:none;}
+    nav.open{
+      display:block;position:fixed;top:70px;left:0;right:0;
+      background:rgba(10,10,11,.97);border-bottom:1px solid var(--line);padding:24px 6vw;
+    }
+    nav.open ul{flex-direction:column;gap:18px;}
     .burger{display:flex;}
     .hero h1{font-size:34px;}
     .service-row{grid-template-columns:56px 1fr;grid-template-areas:"icon title" "num title";}
@@ -174,51 +188,51 @@
 <body>
 
 <header id="header">
-  <div class="logo"><span class="r">RESULT</span><span class="c">CONNECT</span></div>
-  <nav>
+  <div class="logo"><span class="r">CONNECT</span><span class="c">PONTIS</span><span class="llc">LLC</span></div>
+  <nav id="nav">
     <ul>
-      <li><a href="#home">Início</a></li>
-      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
       <li><a href="#cloud">Cloud</a></li>
-      <li><a href="#filosofia">Projetos</a></li>
-      <li><a href="#contato">Contato</a></li>
+      <li><a href="#philosophy">Approach</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
-  <div class="burger"><span></span><span></span><span></span></div>
+  <div class="burger" id="burger"><span></span><span></span><span></span></div>
 </header>
 
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-inner">
-    <div class="eyebrow">Result Connect</div>
-    <h1 style="margin-top:16px;">Conectando <b>estratégia</b>, tecnologia e <b>resultados</b>.</h1>
-    <p>Transformamos desafios em soluções reais utilizando estratégia, tecnologia, infraestrutura e inovação.</p>
+    <div class="eyebrow">Connect Pontis LLC · United States</div>
+    <h1 style="margin-top:16px;">Connecting <b>strategy</b>, technology, and <b>measurable results</b>.</h1>
+    <p>We turn operational bottlenecks into scalable digital systems through custom automation, high-converting web engineering, and cloud infrastructure.</p>
     <div class="hero-actions">
-      <a href="#servicos" class="btn btn-solid">Conheça nossos serviços</a>
-      <a href="#contato" class="btn">Conectar meu negócio</a>
+      <a href="#services" class="btn btn-solid">Explore Our Services</a>
+      <a href="https://wa.me/5511943658504?text=Hello%20Connect%20Pontis%20LLC%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn">Message Us on WhatsApp</a>
     </div>
   </div>
 </section>
 
-<!-- O QUE FAZEMOS -->
-<section class="section services" id="servicos">
+<!-- WHAT WE DO -->
+<section class="section services" id="services">
   <div class="wrap">
-    <div class="eyebrow">O que fazemos</div>
-    <h2 class="section-title" style="margin-top:12px;">Do planejamento à execução</h2>
-    <p class="section-sub">Conectamos estratégia, tecnologia e pessoas para entregar resultados reais.</p>
+    <div class="eyebrow">What We Do</div>
+    <h2 class="section-title" style="margin-top:12px;">From blueprint to deployment</h2>
+    <p class="section-sub">We align technical execution with business goals so your team ships faster and scales without friction.</p>
 
     <div style="margin-top:20px;">
       <div class="service-row c-estrategia">
         <div class="service-icon">◎</div>
         <div class="service-num display">01</div>
         <div class="service-title-wrap">
-          <div class="service-title">Estratégia</div>
-          <div class="service-desc">Planejamento, posicionamento e crescimento empresarial.</div>
+          <div class="service-title">Strategy</div>
+          <div class="service-desc">Technical roadmaps, positioning, and operational architecture built for growth.</div>
           <ul class="service-bullets">
-            <li>Diagnóstico e Planejamento</li>
-            <li>Modelo de Negócio</li>
-            <li>Processos e Estrutura</li>
-            <li>Parcerias e Expansão</li>
+            <li>Systems Audit &amp; Roadmap</li>
+            <li>Business Architecture</li>
+            <li>Workflow Optimization</li>
+            <li>Partnerships &amp; Expansion</li>
           </ul>
         </div>
       </div>
@@ -227,13 +241,13 @@
         <div class="service-icon">📣</div>
         <div class="service-num display">02</div>
         <div class="service-title-wrap">
-          <div class="service-title">Marketing</div>
-          <div class="service-desc">Sites, SEO, campanhas, conteúdo e presença digital.</div>
+          <div class="service-title">Digital Presence &amp; Growth</div>
+          <div class="service-desc">High-speed landing pages, technical SEO, and conversion-focused campaigns.</div>
           <ul class="service-bullets">
-            <li>Gestão de Tráfego</li>
-            <li>Conteúdo e Redes Sociais</li>
-            <li>Branding e Posicionamento</li>
-            <li>Campanhas e Performance</li>
+            <li>Paid Traffic Management</li>
+            <li>Landing Pages &amp; Funnels</li>
+            <li>Brand Positioning</li>
+            <li>Performance Campaigns</li>
           </ul>
         </div>
       </div>
@@ -242,13 +256,13 @@
         <div class="service-icon display">&lt;/&gt;</div>
         <div class="service-num display">03</div>
         <div class="service-title-wrap">
-          <div class="service-title">Tecnologia</div>
-          <div class="service-desc">Sistemas, automações, IA, APIs e integrações.</div>
+          <div class="service-title">Technology &amp; Automation</div>
+          <div class="service-desc">Custom web apps, Python automation, webhooks, AI workflows, and API integrations.</div>
           <ul class="service-bullets">
-            <li>Desenvolvimento de Sites e Apps</li>
-            <li>Automação e Integrações</li>
-            <li>Sistemas e Ferramentas</li>
-            <li>IA e Análise de Dados</li>
+            <li>Web &amp; App Development</li>
+            <li>Workflow Automation &amp; APIs</li>
+            <li>Custom Internal Tools</li>
+            <li>AI &amp; Data Pipelines</li>
           </ul>
         </div>
       </div>
@@ -257,13 +271,13 @@
         <div class="service-icon">☁</div>
         <div class="service-num display">04</div>
         <div class="service-title-wrap">
-          <div class="service-title">Infraestrutura</div>
-          <div class="service-desc">Cloud, VPS, Docker, Linux, VPN e Segurança.</div>
+          <div class="service-title">Infrastructure</div>
+          <div class="service-desc">Cloud environments, VPS, Docker, Linux servers, VPNs, and security hardening.</div>
           <ul class="service-bullets">
-            <li>Servidores e Cloud</li>
-            <li>Segurança e Backup</li>
-            <li>Redes e VPN</li>
-            <li>Monitoramento e Suporte</li>
+            <li>Cloud &amp; VPS Deployment</li>
+            <li>Security &amp; Automated Backups</li>
+            <li>Private Networks &amp; VPN</li>
+            <li>24/7 Monitoring &amp; Support</li>
           </ul>
         </div>
       </div>
@@ -272,13 +286,13 @@
         <div class="service-icon">🚀</div>
         <div class="service-num display">05</div>
         <div class="service-title-wrap">
-          <div class="service-title">Operação</div>
-          <div class="service-desc">Implantação, suporte, treinamento e evolução contínua.</div>
+          <div class="service-title">Operations</div>
+          <div class="service-desc">Seamless onboarding, dedicated support, team training, and continuous iteration.</div>
           <ul class="service-bullets">
-            <li>Implantação</li>
-            <li>Suporte Contínuo</li>
-            <li>Treinamento</li>
-            <li>Evolução do Projeto</li>
+            <li>Turnkey Deployment</li>
+            <li>Ongoing Technical Support</li>
+            <li>Team Onboarding</li>
+            <li>Continuous Iteration</li>
           </ul>
         </div>
       </div>
@@ -286,22 +300,22 @@
   </div>
 </section>
 
-<!-- FILOSOFIA -->
-<section class="section philosophy" id="filosofia">
+<!-- PHILOSOPHY -->
+<section class="section philosophy" id="philosophy">
   <div class="wrap">
-    <div class="eyebrow">Nossa filosofia</div>
-    <h2 class="section-title" style="margin-top:12px;">Princípios que guiam cada projeto</h2>
+    <div class="eyebrow">Our Philosophy</div>
+    <h2 class="section-title" style="margin-top:12px;">Principles behind every build</h2>
     <div class="philosophy-lines">
-      <p><b>Gerar.</b> Estruturar. Escalar.</p>
-      <p>Quem resolve problemas <b>conquista clientes.</b></p>
-      <p>Tecnologia conecta. Estratégia transforma. <b>Resultados permanecem.</b></p>
+      <p><b>Build.</b> Structure. Scale.</p>
+      <p>Businesses that solve real problems <b>win lasting clients.</b></p>
+      <p>Technology connects. Strategy transforms. <b>Results endure.</b></p>
     </div>
 
     <div class="results-box">
-      <div><div class="val display">↑</div><div class="label">Crescimento</div></div>
+      <div><div class="val display">↑</div><div class="label">Growth</div></div>
       <div><div class="val display">⚡</div><div class="label">Performance</div></div>
-      <div><div class="val display">◆</div><div class="label">Valor</div></div>
-      <div><div class="val display">⟡</div><div class="label">Conexão</div></div>
+      <div><div class="val display">◆</div><div class="label">Value</div></div>
+      <div><div class="val display">⟡</div><div class="label">Connection</div></div>
     </div>
   </div>
 </section>
@@ -309,12 +323,12 @@
 <!-- CLOUD -->
 <section class="section cloud" id="cloud">
   <div class="wrap">
-    <div class="eyebrow">Infraestrutura</div>
-    <h2 class="section-title" style="margin-top:12px;">Result Connect Cloud</h2>
-    <p class="section-sub">Seu ambiente profissional preparado para qualquer lugar.</p>
+    <div class="eyebrow">Infrastructure</div>
+    <h2 class="section-title" style="margin-top:12px;">Connect Pontis Cloud</h2>
+    <p class="section-sub">Production-ready environments engineered for speed, reliability, and security.</p>
 
     <div class="cloud-panel">
-      <p>Servidores prontos para produção, com stack moderna, segurança e monitoramento — para você focar no que importa: o seu negócio.</p>
+      <p>Dedicated servers configured with a modern stack, automated backups, and active monitoring — so you stay focused on running your business.</p>
       <div class="stack-pills">
         <span>Ubuntu</span><span>Docker</span><span>Python</span><span>FastAPI</span>
         <span>PostgreSQL</span><span>Git</span><span>VPN</span><span>Cloud</span>
@@ -323,26 +337,37 @@
   </div>
 </section>
 
-<!-- CONTATO -->
-<section class="section contact" id="contato">
+<!-- CONTACT -->
+<section class="section contact" id="contact">
   <div class="wrap">
-    <div class="eyebrow">Contato</div>
-    <h2 style="margin-top:12px;">Vamos conversar sobre seu projeto.</h2>
-    <p>Conte pra gente o desafio do seu negócio e vamos construir a solução certa, do planejamento à execução.</p>
-    <a href="#" class="btn btn-solid">Conectar meu negócio</a>
+    <div class="eyebrow">Contact</div>
+    <h2 style="margin-top:12px;">Let’s talk about your project.</h2>
+    <p>Tell us what you’re building or automating, and we’ll deliver a clear scope and fast turnaround.</p>
+    <div class="contact-actions">
+      <a href="https://wa.me/5511943658504?text=Hello%20Connect%20Pontis%20LLC%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn btn-solid">Start a Conversation</a>
+      <a href="tel:+14099953526" class="btn">Call US Office</a>
+    </div>
+    <div class="us-phone">US Direct Line: <a href="tel:+14099953526">+1 (409) 995-3526</a></div>
   </div>
 </section>
 
 <footer>
-  <div class="logo"><span class="r">RESULT</span><span class="c">CONNECT</span></div>
-  <div class="foot-tag">Conectando estratégia, tecnologia e resultados.</div>
-  <div class="foot-copy">© 2026 Result Connect. Todos os direitos reservados.</div>
+  <div class="logo"><span class="r">CONNECT</span><span class="c">PONTIS</span><span class="llc">LLC</span></div>
+  <div class="foot-tag">Connecting strategy, technology, and measurable results.</div>
+  <div class="foot-entity">Registered US Entity · United States</div>
+  <div class="foot-copy">© 2026 Connect Pontis LLC. All rights reserved.</div>
 </footer>
 
 <script>
   const header = document.getElementById('header');
   window.addEventListener('scroll', () => {
     header.classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  const burger = document.getElementById('burger');
+  const nav = document.getElementById('nav');
+  burger.addEventListener('click', () => {
+    nav.classList.toggle('open');
   });
 </script>
 </body>
